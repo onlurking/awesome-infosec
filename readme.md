@@ -88,6 +88,11 @@ This course is good for beginner It contains introduction to cybersecurity, The 
 
 - [University of Washington - Essentials of Cybersecurity](https://www.edx.org/professional-certificate/uwashingtonx-essentials-cybersecurity)
 
+#### AppSec.training - Securing Agentic Systems
+Free course with eight lessons and eight hands-on labs on attacking and defending LLM agents. It covers threat modeling an agent, sandboxing code execution, safe tool design, MCP security, authorization and guardrails, and ends with an exam and a certificate of completion.
+
+- [AppSec.training - Securing Agentic Systems](https://appsec.training/courses/securing-agentic-systems)
+
 Academic Courses
 ================
 
