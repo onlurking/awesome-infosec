@@ -787,6 +787,12 @@ This is a course in defensive security.
 
 - [Onion Link](http://dds6qkxpwdeubwucdiaord2xgbbeyds25rbsgr73tbfpqpt4a6vjwsyd.onion/wiki/Documentation)
 
+#### VoraPrep Open Reference - Security & Compliance Rules Index
+Free, ad-free, no-login reference index covering primary cybersecurity, audit, and privacy frameworks (NIST, ISO 27001, SOC 2, CISSP, CCSP, CISA, CISM, CRISC, CompTIA Security+), paired with a CC-BY-4.0 open-access certification blueprint and CPE renewal directory.
+
+- [Security & Compliance Rules Index](https://voraprep.com/rules?kingdom=cyber)
+- [Open Licensure & Certification Directory](https://voraprep.com/licensure-directory)
+
 Related Awesome Lists
 =====================
 
