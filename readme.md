@@ -654,6 +654,11 @@ SQLi-LABS is a comprehensive test bed to Learn and understand nitti gritty of SQ
 - [SQLi-LABS](https://github.com/Audi-1/sqli-labs)
 - [SQLi-LABS Videos](http://www.securitytube.net/user/Audi)
 
+## SOC Home Lab
+SOC Home Lab is a free, MIT-licensed set of hands-on blue-team labs built on synthetic data. It includes CISA KEV hunt packs, a CloudTrail IOC analyzer with an in-browser demo, phishing header analysis, and ELF binary triage. The Terraform AWS mini-SOC is optional.
+
+- [SOC Home Lab](https://szzxli.github.io/soc-home-lab/web/?ref=gh-onlurking)
+
 Capture the Flag
 ================
 
