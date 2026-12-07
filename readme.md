@@ -49,6 +49,7 @@ This course focuses on how to design and build secure systems with a human-centr
 
 #### Offensive Security & AI Red Team Frameworks
 
+- [MITRE CVE AWG Records MCP](https://www.mcpstamp.com/free-servers/mitre-cve-awg-records-mcp/) - Free MCP server for querying official MITRE CVE records and vulnerability metadata.
 - [Violin](https://github.com/Strategic-Automation/violin) - AI-native pentest framework and Hermes agent profile/plugin for autonomous, human-in-the-loop offensive security (IDOR/SSRF/XSS triage, multi-stage agentic testing).
 
 
