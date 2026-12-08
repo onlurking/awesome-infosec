@@ -787,6 +787,12 @@ This is a course in defensive security.
 
 - [Onion Link](http://dds6qkxpwdeubwucdiaord2xgbbeyds25rbsgr73tbfpqpt4a6vjwsyd.onion/wiki/Documentation)
 
+#### ShipVet - AI Coding Agent & Pre-Ship Security Documentation
+An open-source (MIT), zero-dependency local CLI and native MCP security scanner with ad-free hardening guides covering invisible Unicode/BiDi prompt injection (`AI-006`), MCP config pinning, AI slopsquatting defense across 7 package ecosystems, secrets/IaC/CVE scanning, SARIF 2.1.0, and CycloneDX 1.5 SBOMs. Runs completely offline in local developer agents and CI pipelines.
+
+- [ShipVet Documentation & Hardening Guides](https://bradley0710.github.io/shipvet/)
+- [ShipVet Source (CLI & MCP Server)](https://github.com/bradley0710/shipvet)
+
 Related Awesome Lists
 =====================
 
