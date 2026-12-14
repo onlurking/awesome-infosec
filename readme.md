@@ -527,6 +527,9 @@ Exploring one-way hash function and its applications using OpenSSL.
 - [Public-Key Cryptography and PKI Lab](http://www.cis.syr.edu/~wedu/seed/Labs_12.04/Crypto/Crypto_PublicKey)<br>
 Exploring public-key cryptography, digital signature, certificate, and PKI using OpenSSL.
 
+- [QuorumProof Offline Ed25519 Evidence Bundle Verifier](https://quorumproof.com/tools/offline-evidence-bundle-verifier/)<br>
+Interactive browser lab for verifying SHA-256 hashes and Ed25519 signatures offline, testing one-cent tamper detection in memory, and reproducing checks locally with Python and OpenSSL.
+
 ### Mobile Security Labs
 These labs focus on the smartphone security, covering the most common vulnerabilities and attacks on mobile devices. An Android VM is provided for these labs.
 
