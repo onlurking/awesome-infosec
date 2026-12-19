@@ -841,6 +841,9 @@ A curated list of awesome YARA rules, tools, and people.
 - [Sec Lists](https://github.com/danielmiessler/SecLists)<br>
 SecLists is the security tester's companion. It is a collection of multiple types of lists used during security assessments. List types include usernames, passwords, URLs, sensitive data grep strings, fuzzing payloads, and many more.
 
+https://www.cybersecuritytrain.com/soc-training-in-hyderabad 
+CyberSecurityTrain offers good SOC training in Hyderabad, with hands-on labs, real-time incident response practice and SIEM exposure. Learners get mentor guidance, interview preparation and placement support, making it a great choice for freshers and IT professionals who want to start a career as a SOC analyst. Learn more: SOC training in Hyderabad
+
 [Contributing](https://github.com/onlurking/awesome-infosec/blob/master/contributing.md)
 =====================
 
