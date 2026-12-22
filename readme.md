@@ -385,6 +385,31 @@ Free course designed to teach students security theory and have them execute def
 - [WiFi Pro](https://training.thexero.co.uk/wifi-pro)<br>
 This course covers the very foundations of how WiFi works, through to practical exercises to demonstrate the skills needed to succeed as a professional penetration tester. From personal WPA and WPA2 to secure and insecure Enterprtise WPA, and the latest WPA3. The included lab environment allows students to have hands-on practical skills they can use in the real world. 
 
+## SEKTOR7 Institute - Online Offensive Security Training
+
+- [Malware Development Essentials](https://www.sektor7.institute/course/rto-md1)<br>
+Introduces the fundamentals of offensive coding for Windows using C and assembly. Students learn how to analyze Portable Executable (PE) file structures, encode payloads, and build custom droppers from scratch. The course also covers core code injection techniques used to execute payloads stealthily inside legitimate processes.
+
+- [Malware Development Intermediate](https://www.sektor7.institute/course/rto-md2)<br>
+Expands on foundational offensive engineering with advanced Windows internals and stealth capabilities. The curriculum walks through API hooking, process enumeration, and cross-architecture migration between 32-bit and 64-bit processes. Participants also learn how to develop reflective binaries that load directly into memory without touching the disk.
+
+- [Malware Development Advanced Vol. 1](https://www.sektor7.institute/course/rto-md3)<br>
+Focuses on sophisticated user-land rootkit mechanics and covert execution techniques on Windows. Topics include creating hidden storage, locating undocumented objects in memory, and bypassing user-mode monitoring. The training also demonstrates how to build and execute custom Common Object File Format (COFF) payloads in memory.
+
+- [Malware Development Advanced Vol. 2](https://www.sektor7.institute/course/rto-md4)<br>
+Dives deep into Windows kernel architecture and low-level system manipulation. Students explore kernel-mode driver architecture, user-to-kernel communication, and Direct Kernel Object Manipulation (DKOM). The course also covers manipulating process tokens and privileges directly from kernel space.
+
+- [Windows Evasion](https://www.sektor7.institute/course/rto-wev)<br>
+Examines how modern Endpoint Detection and Response (EDR) and antivirus solutions monitor system activity. The course teaches practical strategies to bypass static signatures, behavioral heuristics, and memory scanning mechanisms. Students practice modifying offensive tools to operate undetected in heavily monitored enterprise environments.
+
+- [Privilege Escalation in Windows](https://www.sektor7.institute/course/rto-lpe)<br>
+Provides a hands-on breakdown of 20 practical methods for breaking Windows security boundaries. Each module demonstrates how to identify misconfigurations and abuse system internals to elevate privileges from a standard user to NT AUTHORITY\SYSTEM. The training emphasizes understanding the root cause of each weakness through live debugging and code templates.
+
+- [Windows Persistence](https://www.sektor7.institute/course/rto-pers))<br>
+Covers 27 real-world techniques for maintaining long-term access on compromised Windows systems. Students analyze and implement mechanisms such as COM hijacking, DLL proxying, scheduled tasks, and WMI event subscriptions. The course highlights both the implementation details for red teams and the forensic artifacts left behind on the host.
+
+
+
 
 Laboratories
 ============
