@@ -787,6 +787,11 @@ This is a course in defensive security.
 
 - [Onion Link](http://dds6qkxpwdeubwucdiaord2xgbbeyds25rbsgr73tbfpqpt4a6vjwsyd.onion/wiki/Documentation)
 
+#### Linux Hardening, The Threat-Model-First Guide - Secure OS
+A Linux hardening guide that starts from a four-question threat model, then gives commented configurations for sysctl kernel parameters, AppArmor and SELinux, kernel boot parameters, filesystem and service hardening, verified boot and Secure Boot, and ends with a checklist grouped by threat model.
+
+- [Linux Hardening Guide](https://secure-os.org/articles/linux-hardening/)
+
 Related Awesome Lists
 =====================
 
