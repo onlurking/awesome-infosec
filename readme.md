@@ -13,7 +13,12 @@ Table of Contents
 1. [Massive Online Open Courses](#massive-online-open-courses)
 2. [Academic Courses](#academic-courses)
 3. [Laboratories](#laboratories)
-4. [Capture the Flag](#capture-the-flag)
+4. [## Break the Grader
+Break the Grader is a free open-source challenge where you audit a fake company and write your findings in your own words, with proof. A grading engine scores the report and credits only proven findings — false claims cost points. The challenge is to get that grader to accept information it shouldn't: unproven points mean a higher tier than you earned, and that's the vulnerability. It runs locally with no signup, so it works as a self-paced lab for practicing evidence-based reporting, not just exploitation.
+
+- [Break the Grader](https://github.com/dmar1313/break-the-grader)
+
+Capture the Flag](#capture-the-flag)
 5. [Open Security Books](#open-security-books)
 6. [Challenges](#challenges)
 7. [Documentation](#documentation)
