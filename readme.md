@@ -787,6 +787,12 @@ This is a course in defensive security.
 
 - [Onion Link](http://dds6qkxpwdeubwucdiaord2xgbbeyds25rbsgr73tbfpqpt4a6vjwsyd.onion/wiki/Documentation)
 
+#### SlopCodeMonitor
+Open-source static-analysis and supply-chain benchmark observatory indexing AST complexity, cognitive ownership, and dependency review risk across 7,925 GitHub repositories and 121 programming languages.
+
+- [SlopCodeMonitor](https://slopcodemonitor.ai/)
+- [SlopCodeMonitor GitHub Action](https://github.com/evan-mercer-dev/slopcodemonitor-action)
+
 Related Awesome Lists
 =====================
 
