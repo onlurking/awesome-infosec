@@ -787,6 +787,12 @@ This is a course in defensive security.
 
 - [Onion Link](http://dds6qkxpwdeubwucdiaord2xgbbeyds25rbsgr73tbfpqpt4a6vjwsyd.onion/wiki/Documentation)
 
+#### Sumlator Open Web Security Datasets and Technical Reference
+Free, zero-auth open web security observatory publishing 48 CC BY 4.0 Parquet/CSV datasets (CERN Zenodo Concept DOI 10.5281/zenodo.25889301, 13-page Technical Data Descriptor PDF) and 17 reproducible notebooks covering HTTP security headers (HSTS/CSP), TLS Certificate Authorities, DNSSEC/SPF/DMARC enforcement, AI crawler policies, and aggregate web CVE telemetry across 9.0M+ passively crawled websites.
+
+- [Sumlator Open Web Security Datasets](https://github.com/sumlator/sumlator-open-datasets)
+- [Sumlator Live Security Audits and Reports](https://sumlator.com/reports)
+
 Related Awesome Lists
 =====================
 
